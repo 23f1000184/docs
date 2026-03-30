@@ -33,7 +33,7 @@ For example, if you and another person both edited the file `styleguide.md` on t
    cd REPOSITORY-NAME
    ```
 
-1. Generate a list of the files affected by the merge conflict. In this example, the file _styleguide.md_ has a merge conflict.
+1. Generate a list of the files affected by the merge conflict. In this example, the file `styleguide.md` has a merge conflict.
 
    ```shell
    $ git status
